@@ -1,0 +1,36 @@
+# Moniteur (exemple : 1920x1080 à 60Hz)
+monitor=,1920x1080@60,0x0,1
+
+# Mode Tiling Automatique (comme Pop!_OS)
+exec-once=hyprctl dispatch workspace 1
+
+# Définition des touches (Mod = Super/Win)
+bind=SUPER, Return, exec, kitty  # Ouvrir un terminal
+bind=SUPER, Q, killactive,       # Fermer une fenêtre
+bind=SUPER, M, exit,             # Quitter Hyprland
+bind=SUPER, V, togglefloating,   # Mettre une fenêtre en flottante
+bind=SUPER, F, fullscreen,       # Mettre une fenêtre en plein écran
+
+# Navigation entre fenêtres
+bind=SUPER, H, movefocus, l
+bind=SUPER, L, movefocus, r
+bind=SUPER, K, movefocus, u
+bind=SUPER, J, movefocus, d
+
+# Déplacement des fenêtres
+bind=SUPER SHIFT, H, movewindow, l
+bind=SUPER SHIFT, L, movewindow, r
+bind=SUPER SHIFT, K, movewindow, u
+bind=SUPER SHIFT, J, movewindow, d
+
+# Changement d’espace de travail (WS)
+bind=SUPER, 1, workspace, 1
+bind=SUPER, 2, workspace, 2
+bind=SUPER, 3, workspace, 3
+bind=SUPER, 4, workspace, 4
+
+# Déplacement d’une fenêtre vers un autre WS
+bind=SUPER SHIFT, 1, movetoworkspace, 1
+bind=SUPER SHIFT, 2, movetoworkspace, 2
+bind=SUPER SHIFT, 3, movetoworkspace, 3
+bind=SUPER SHIFT, 4, movetoworkspace, 4
